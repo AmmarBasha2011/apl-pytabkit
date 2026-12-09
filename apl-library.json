@@ -1,20 +1,20 @@
 {
-  "name": "pytabkit",
-  "package": "pytabkit",
-  "version": "1.0.0",
-  "title": "مكتبة pytabkit — مكتبة pytabkit للغة APL للغة APL",
-  "description": "مكتبة pytabkit للغة APL. كلمات عربية للغة APL تلف حزمة pytabkit.",
-  "entry": "pytabkit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytabkit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytabkit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytabkit"
+ "name": "pytabkit",
+ "package": "pytabkit",
+ "version": "1.0.0",
+ "title": "مكتبة pytabkit للغة APL",
+ "description": "مكتبة pytabkit للغة APL. كلمات عربية للغة APL تلف حزمة pytabkit.",
+ "entry": "pytabkit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytabkit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytabkit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytabkit"
 }
