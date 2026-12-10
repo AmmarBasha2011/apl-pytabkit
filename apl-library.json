@@ -3,7 +3,7 @@
  "package": "pytabkit",
  "version": "1.0.0",
  "title": "مكتبة pytabkit للغة APL",
- "description": "مكتبة pytabkit للغة APL. كلمات عربية للغة APL تلف حزمة pytabkit.",
+ "description": "نماذج تعلّم للبيانات الجدولية بأسماء عربية: المعايير والتحسين.",
  "entry": "pytabkit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
